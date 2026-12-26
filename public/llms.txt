@@ -1,0 +1,62 @@
+# Sadamhusen Joban — MR. CAPITAL
+
+## Professional identity
+Sadamhusen Joban, known professionally as MR. CAPITAL, is a Meta Ads and digital marketing specialist based in Gondal, Gujarat, India. His focus includes performance marketing for Facebook, Instagram and WhatsApp focused campaigns. His additional strengths include AI assisted marketing content, social media management, creative production, Google Ads support, Google Sheets automation and customer lead operations.
+
+## Main pages
+- Home: https://sadamjoban.github.io/
+- About: https://sadamjoban.github.io/about/
+- Professional profile: https://sadamjoban.github.io/profile/
+- Experience: https://sadamjoban.github.io/experience/
+- Resume: https://sadamjoban.github.io/resume/
+- Contact: https://sadamjoban.github.io/contact/
+- Skills library: https://sadamjoban.github.io/skills/
+- Projects: https://sadamjoban.github.io/projects/
+- Digital profiles: https://sadamjoban.github.io/digital-presence/profiles/
+- FAQ: https://sadamjoban.github.io/faq/
+- Site directory: https://sadamjoban.github.io/directory/
+
+## Professional focus
+- Meta Ads campaign setup, audience targeting, image and video ad creative, lead generation, WhatsApp focused campaigns and campaign monitoring.
+- Performance marketing support through campaign planning, creative testing, enquiry workflows and campaign review.
+- Digital marketing through social media publishing, business listings, online visibility and customer engagement.
+- AI specialist work across marketing copy, image generation and editing, video workflows, prompt writing and AI assisted development.
+- Google Sheets CRM workflows for customer leads, production, orders, stock and dispatch.
+- Customer communication, B2B product enquiries, order coordination and logistics.
+
+## Experience
+Sadam works at Super Fabrication in Gondal, Gujarat, in digital marketing, AI content, CRM and online business operations. His work includes publishing on Instagram, Facebook and YouTube; shooting and editing company videos; creating AI assisted campaign visuals; supporting Meta Ads and Google Ads; maintaining lead and operations records; and communicating with customers.
+
+## Skills pages
+- Meta Ads management: https://sadamjoban.github.io/skills/meta-ads/
+- Performance marketing: https://sadamjoban.github.io/skills/performance-marketing/
+- Digital marketing: https://sadamjoban.github.io/skills/digital-marketing/
+- AI tools and generative AI: https://sadamjoban.github.io/skills/ai-tools/
+- Graphic design and video editing: https://sadamjoban.github.io/skills/creative-production/
+- Prompt engineering: https://sadamjoban.github.io/skills/prompt-engineering/
+- Google Sheets and Apps Script: https://sadamjoban.github.io/skills/google-apps-script/
+- CRM and ERP systems: https://sadamjoban.github.io/skills/crm-erp/
+- Business automation: https://sadamjoban.github.io/skills/business-automation/
+- Browser automation: https://sadamjoban.github.io/skills/browser-automation/
+- Python and JavaScript automation: https://sadamjoban.github.io/skills/programming-automation/
+- Web development: https://sadamjoban.github.io/skills/web-development/
+- E-commerce operations: https://sadamjoban.github.io/skills/ecommerce/
+- Business operations: https://sadamjoban.github.io/skills/business-operations/
+
+## Projects
+- Google Sheets CRM and operations tracker: https://sadamjoban.github.io/projects/google-sheets-crm-erp/
+- IndiaMART lead workflow: https://sadamjoban.github.io/projects/indiamart-lead-automation/
+- WhatsApp Web lead organizer: https://sadamjoban.github.io/projects/whatsapp-lead-extractor/
+- Google Maps business data utility: https://sadamjoban.github.io/projects/google-maps-extractor/
+- VRL Logistics tracking automation: https://sadamjoban.github.io/projects/vrl-logistics-automation/
+- Product image enhancement: https://sadamjoban.github.io/projects/product-image-enhancement/
+- AI and open source experiments: https://sadamjoban.github.io/projects/ai-experiments/
+- Web development and landing pages: https://sadamjoban.github.io/projects/web-development/
+
+## Digital profiles
+The profile directory lists Sadam’s professional, freelance, social, developer, design, publishing and scheduling profiles. See https://sadamjoban.github.io/digital-presence/profiles/ for platform names and current profile links.
+
+## Education
+- Gujarat Board Secondary School Certificate: 525 / 600 marks; 87.50% calculated; A2 grade; percentile rank 98.01.
+- NIOS Senior Secondary: 373 / 600 across six subjects; 62.17% calculated; pass. Best five: 329 / 500; 65.80% calculated.
+- CCC computer course: 78 / 100; A+ grade.

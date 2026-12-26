@@ -1,0 +1,13 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { withBase } from '@/data/site-path';
+import { buildSearchIndex } from '@/data/search';
+import { getCollection } from 'astro:content';
+const projects = await getCollection('projects');
+const articles = await getCollection('insights');
+const searchItems = buildSearchIndex(projects, articles);
+---
+
+<BaseLayout title="Page not found" description="This page could not be found. Browse the site directory or return home." path="/404/" searchItems={searchItems} noindex>
+  <section class="shell not-found"><p class="eyebrow">404 · Page not found</p><h1>This page isn’t here.</h1><p>The address may have changed, or the link may be incomplete. Continue through the site directory or return to the homepage.</p><div class="button-row"><a class="button button-primary" href={withBase('/')}>Go to homepage <span aria-hidden="true">↗</span></a><a class="button" href={withBase('/directory/')}>Open site directory</a></div></section>
+</BaseLayout>

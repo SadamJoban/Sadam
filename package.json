@@ -1,0 +1,29 @@
+{
+  "name": "sadam-joban-digital-presence",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "qa:static": "node scripts/validate-static.mjs",
+    "resume:pdf": "node scripts/build-resume-pdf.mjs",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/playfair-display": "^5.2.6",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.1.18",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.8.3"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
+  }
+}

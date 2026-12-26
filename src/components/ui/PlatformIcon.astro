@@ -1,0 +1,10 @@
+---
+import { platformIcon } from '@/data/platform-icons';
+
+const { platform } = Astro.props as { platform: string };
+const glyph = platformIcon(platform);
+---
+
+<span class="profile-mark" aria-hidden="true">
+  <svg class="platform-glyph" viewBox="0 0 32 32" focusable="false" set:html={glyph}></svg>
+</span>

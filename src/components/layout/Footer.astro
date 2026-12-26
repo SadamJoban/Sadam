@@ -1,0 +1,36 @@
+---
+import { footerNavigation } from '@/data/navigation';
+import { personal, site } from '@/data/personal';
+import { withBase } from '@/data/site-path';
+import { profiles } from '@/data/profiles';
+const social = profiles.filter((profile) => ['LinkedIn', 'GitHub', 'Instagram', 'Upwork'].includes(profile.platform));
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="shell footer-main">
+    <div class="footer-identity">
+      <a class="footer-mark" href={withBase('/')} aria-label={`${personal.name}, home`}>
+        <img src={withBase(site.markPath)} alt="SJ" width="68" height="68" loading="lazy" />
+      </a>
+      <p class="eyebrow">{personal.brand}</p>
+      <h2>{personal.name}</h2>
+      <p class="footer-note">Practical digital work at the meeting point of technology, automation and business.</p>
+    </div>
+    <div class="footer-links">
+      <h3>Explore</h3>
+      {footerNavigation.map((item) => <a href={withBase(item.href)}>{item.label}</a>)}
+    </div>
+    <div class="footer-links">
+      <h3>Find me</h3>
+      {social.map((profile) => <a href={profile.url} target="_blank" rel="noopener noreferrer">{profile.platform} <span aria-hidden="true">↗</span></a>)}
+      <a href={`mailto:${personal.email}`}>Email <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <span>© {year} {personal.name}. All rights reserved.</span>
+    <a href={withBase('/directory/')}>Site directory</a>
+    <a href={withBase('/llms.txt')}>Knowledge index</a>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>

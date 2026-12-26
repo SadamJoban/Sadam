@@ -1,0 +1,12 @@
+---
+import { withBase } from '@/data/site-path';
+type Project = { id: string; data: { title: string; description: string; status: string; stage: string; technologies: string[] } };
+const { project } = Astro.props as { project: Project };
+const path = `/projects/${project.id}/`;
+---
+
+<article class="project-row" data-project-card data-search-text={`${project.data.title} ${project.data.description} ${project.data.technologies.join(' ')}`.toLowerCase()}>
+  <span class="project-index" aria-hidden="true">{project.id.slice(0, 2).toUpperCase()}</span>
+  <div class="project-copy"><p class="eyebrow">{project.data.stage}</p><h3><a href={withBase(path)}>{project.data.title}</a></h3><p>{project.data.description}</p><div class="tag-list">{project.data.technologies.slice(0, 4).map((item) => <span>{item}</span>)}</div></div>
+  <a class="project-arrow" href={withBase(path)} aria-label={`Read about ${project.data.title}`}>↗</a>
+</article>

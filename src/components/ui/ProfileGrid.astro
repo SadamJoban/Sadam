@@ -1,0 +1,23 @@
+---
+import type { Profile } from '@/data/profiles';
+import PlatformIcon from '@/components/ui/PlatformIcon.astro';
+const { profiles, showFilters = false } = Astro.props as { profiles: Profile[]; showFilters?: boolean };
+const categories = [...new Set(profiles.map((profile) => profile.category))];
+---
+
+{showFilters && <div class="directory-controls" data-profile-controls>
+  <label class="search-field"><span class="visually-hidden">Search profiles</span><input type="search" placeholder="Search a platform or profile" data-profile-search /></label>
+  <div class="filter-row" role="group" aria-label="Filter profiles by category">
+    <button class="filter-chip is-active" type="button" data-profile-filter="all" aria-pressed="true">All <span>{profiles.length}</span></button>
+    {categories.map((category) => <button class="filter-chip" type="button" data-profile-filter={category} aria-pressed="false">{category.replace('-', ' ')} <span>{profiles.filter((profile) => profile.category === category).length}</span></button>)}
+  </div>
+</div>}
+
+<div class="profile-list" data-profile-list>
+  {profiles.map((profile) => <article class="profile-row" data-profile-card data-category={profile.category} data-search-text={`${profile.platform} ${profile.name} ${profile.description}`.toLowerCase()}>
+    <PlatformIcon platform={profile.platform} />
+    <div class="profile-copy"><h3>{profile.platform}</h3><p>{profile.name}</p><small>{profile.description}</small></div>
+    <a class="text-link" href={profile.url} target="_blank" rel="noopener noreferrer">Open profile <span aria-hidden="true">↗</span></a>
+  </article>)}
+  <p class="empty-state" data-profile-empty hidden>No profiles match that search.</p>
+</div>

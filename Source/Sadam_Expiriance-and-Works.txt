@@ -1,0 +1,130 @@
+# SADAM JOBAN MURI — PROFESSIONAL PROFILE & PROJECT HISTORY
+
+## Professional Overview
+
+Sadam Joban Muri is a technology-focused professional with hands-on experience and practical interests in Web Development, AI Tools, Business Automation, Google Workspace Automation, Digital Marketing, AI-assisted development, and custom business software solutions.
+
+He works on building practical digital solutions that automate workflows, improve operational efficiency, simplify business processes, and integrate AI into real-world applications.
+
+## 1. BUSINESS AUTOMATION & WORKFLOW AUTOMATION
+
+- VRL Logistics – Tracking Automation Console: Worked on automating logistics tracking workflows and console-based operations.
+- Browser/Console Automation: Automating repetitive browser and console-based business tasks.
+- Google Sheets Automation: Developed workflow automation using Google Apps Script.
+- Automated Data Processing: Working with automated data collection, processing, updating, and management.
+- Business Process Automation: Simplifying repetitive manual operations through custom automation workflows.
+
+## 2. GOOGLE WORKSPACE & APPS SCRIPT DEVELOPMENT
+
+- Custom Google Sheets automation using Google Apps Script.
+- Automated data entry, processing, and reporting systems.
+- Google Sheets-based analytics dashboards.
+- Custom spreadsheet-based business management applications.
+- Automated reporting and data organization.
+- Integration of scripts with Google Sheets workflows.
+
+## 3. CUSTOM CRM & ERP DEVELOPMENT
+
+- Google Sheets-based Custom CRM Development.
+- Spreadsheet-based ERP System Development.
+- Custom business management dashboards.
+- Customer and business data management systems.
+- Workflow and operational management solutions.
+- Customized business tools using Google Apps Script.
+
+## 4. WEB DEVELOPMENT & WEBSITE CREATION
+
+- Custom website development.
+- Personal portfolio website development.
+- AI-assisted website development.
+- Resume and professional portfolio website creation.
+- Frontend development and UI implementation.
+- Website structure, layout, and responsive design.
+- Working with local development environments and Node.js-based workflows.
+- AI-assisted coding and debugging.
+
+## 5. AI & GENERATIVE AI APPLICATIONS
+
+- AI-assisted resume creation.
+- AI-powered professional profile development.
+- AI-assisted website and application development.
+- AI image editing and product image enhancement.
+- AI-based visual content creation.
+- Prompt engineering and AI workflow experimentation.
+- Exploring AI agents, coding assistants, and development tools.
+- Using AI to automate technical and creative workflows.
+
+## 6. DIGITAL MARKETING & CONTENT CREATION
+
+- YouTube channel content management.
+- YouTube monetization eligibility and content strategy research.
+- Digital content optimization.
+- AI-assisted content creation and editing.
+
+## 7. PRODUCT IMAGE EDITING & VISUAL ENHANCEMENT
+
+- Industrial product image cleaning.
+- Metal mould and component image enhancement.
+- Rust and dirt reduction while preserving original appearance.
+- Product photography cleanup.
+- Maintaining realistic textures and avoiding artificial AI-generated appearances.
+
+## 8. SOFTWARE DEVELOPMENT & TECHNICAL EXPERIMENTATION
+
+- AI-assisted coding using development agents and IDEs.
+- Antigravity AI development environment exploration.
+- Unity game development exploration.
+- 2D game development concepts and implementation planning.
+- Node.js and npm-based local development workflows.
+- Debugging development environment and execution issues.
+- Exploring AI-powered software development tools.
+
+## 9. AI TOOLS & TECHNICAL RESEARCH
+
+- Researching and experimenting with emerging AI tools.
+- AI agent workflows and automation.
+- AI-assisted software engineering.
+- Prompt engineering.
+- Generative AI applications.
+- AI-powered business productivity solutions.
+- Exploring new AI technologies and practical use cases.
+
+---
+
+## CORE SKILLS & AREAS OF EXPERTISE
+
+1. Web Development
+2. Business Process Automation
+3. Google Apps Script
+4. Google Sheets Automation
+5. Custom CRM & ERP Systems
+6. Workflow Automation
+7. Browser & Console Automation
+8. AI Tools & AI Agents
+9. Prompt Engineering
+10. AI-assisted Coding
+11. Frontend Development
+12. Portfolio & Resume Website Development
+13. Digital Marketing
+14. YouTube Content Management
+15. AI Image Editing
+16. Product Image Enhancement
+17. Technical Research & Experimentation
+18. Software Development Workflows
+
+## PROFESSIONAL WORKING APPROACH
+
+- Focus on practical problem-solving.
+- Build customized solutions rather than relying only on ready-made software.
+- Automate repetitive manual tasks.
+- Use AI to accelerate development and productivity.
+- Combine web technologies, automation, and AI.
+- Experiment with emerging technologies and convert useful ideas into practical solutions.
+
+## PROFILE POSITIONING
+
+Suggested professional headline:
+
+"Web Developer | AI Tools Specialist | Business Automation Developer | Google Apps Script Developer | CRM & ERP Solutions | Digital Marketing"
+
+Important: The above represents project exposure and work areas. Individual project completion status, exact technologies, deployment details, and measurable results should be verified before presenting them as professional achievements.

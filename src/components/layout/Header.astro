@@ -1,0 +1,35 @@
+---
+import { navigation } from '@/data/navigation';
+import { personal, site } from '@/data/personal';
+import { withBase } from '@/data/site-path';
+---
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner shell">
+    <a class="brand-lockup" href={withBase('/')} aria-label={`${personal.name}, home`}>
+      <img class="brand-wordmark" src={withBase(site.logoPath)} alt={`${personal.name} — ${personal.brand}`} width="445" height="135" />
+      <img class="brand-mark" src={withBase(site.markPath)} alt="" width="136" height="135" />
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      {navigation.map((item) => <a href={withBase(item.href)}>{item.label}</a>)}
+      <a class="nav-contact" href={withBase('/contact/')}>Let’s talk <span aria-hidden="true">↗</span></a>
+      <button class="icon-button search-open" type="button" aria-label="Open site search" data-search-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg>
+      </button>
+    </nav>
+    <div class="mobile-actions">
+      <button class="icon-button search-open" type="button" aria-label="Open site search" data-search-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg>
+      </button>
+      <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation" data-menu-toggle>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav shell" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    {navigation.map((item) => <a href={withBase(item.href)}>{item.label}</a>)}
+    <a href={withBase('/resume/')}>Resume</a>
+    <a class="nav-contact" href={withBase('/contact/')}>Contact Sadam <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>

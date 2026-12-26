@@ -1,0 +1,40 @@
+---
+import { personal, site } from '@/data/personal';
+import { canonicalUrl, withBase } from '@/data/site-path';
+import { profiles } from '@/data/profiles';
+const { title, description, path = '/', schemaData, noindex = false } = Astro.props as { title: string; description: string; path?: string; schemaData?: Record<string, unknown> | Record<string, unknown>[]; noindex?: boolean };
+const fullTitle = title === personal.name ? `${personal.name} — ${personal.brand}` : `${title} | ${site.titleSuffix}`;
+const canonical = canonicalUrl(path, Astro.site?.toString());
+const image = new URL(withBase(site.socialImagePath), Astro.site || site.url).toString();
+const person = {
+  '@context': 'https://schema.org', '@type': 'Person', '@id': `${site.url}/#person`,
+  name: personal.name, alternateName: personal.brand, url: site.url,
+  image: new URL(withBase('images/sadam-joban-profile.webp'), Astro.site || site.url).toString(),
+  description: personal.summary, jobTitle: 'Meta Ads and Digital Marketing Specialist',
+  address: { '@type': 'PostalAddress', addressLocality: 'Gondal', addressRegion: 'Gujarat', addressCountry: 'IN' },
+  knowsAbout: ['Meta Ads', 'Digital marketing', 'Performance marketing', 'Lead generation', 'Social media marketing', 'AI assisted content creation', 'Video editing', 'Google Ads', 'Google Sheets automation', 'CRM and lead management'],
+  sameAs: profiles.map((profile) => profile.url),
+};
+const website = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.url}/#website`, name: `${personal.name} — ${personal.brand}`, url: site.url, description: site.defaultDescription, author: { '@id': `${site.url}/#person` } };
+const webpage = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: fullTitle, description, isPartOf: { '@id': `${site.url}/#website` }, about: { '@id': `${site.url}/#person` } };
+const schema = [person, website, webpage, ...(schemaData ? Array.isArray(schemaData) ? schemaData : [schemaData] : [])];
+---
+
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+{noindex && <meta name="robots" content="noindex, follow" />}
+<link rel="canonical" href={canonical} />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={`${personal.name} — ${personal.brand}`} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={image} />
+<meta property="og:image:alt" content={`${personal.name} — ${personal.brand}`} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<link rel="icon" type="image/png" href={withBase(site.markPath)} />
+<link rel="apple-touch-icon" href={withBase(site.markPath)} />
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
